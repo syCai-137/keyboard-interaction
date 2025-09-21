@@ -1,0 +1,13 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+D:/EITF35/lab2/binary_to_sg.sv,1758028914,systemVerilog,,D:/EITF35/lab2/convert_scancode.sv,,binary_to_sg,,uvm,,,,,,
+D:/EITF35/lab2/convert_scancode.sv,1758207831,systemVerilog,,D:/EITF35/lab2/convert_to_binary.sv,,convert_scancode,,uvm,,,,,,
+D:/EITF35/lab2/convert_to_binary.sv,1758050533,systemVerilog,,D:/EITF35/lab2/edge_detector.sv,,convert_to_binary,,uvm,,,,,,
+D:/EITF35/lab2/edge_detector.sv,1758028910,systemVerilog,,D:/EITF35/lab2/keyboard_ctrl.sv,,edge_detector,,uvm,,,,,,
+D:/EITF35/lab2/keyboard_ctrl.sv,1758228914,systemVerilog,,D:/EITF35/lab2/sync_keyboard.sv,,keyboard_ctrl,,uvm,,,,,,
+D:/EITF35/lab2/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,uvm,,,,,,
+D:/EITF35/lab2/project_1/project_1.srcs/sources_1/new/keyboard_top.sv,1758467677,systemVerilog,,D:/EITF35/lab2/tb_top.sv,,keyboard_top,,uvm,,,,,,
+D:/EITF35/lab2/sync_keyboard.sv,1758028917,systemVerilog,,D:/EITF35/lab2/project_1/project_1.srcs/sources_1/new/keyboard_top.sv,,sync_keyboard,,uvm,,,,,,
+D:/EITF35/lab2/tb_top.sv,1758116382,systemVerilog,,,,testbench_top,,uvm,,,,,,

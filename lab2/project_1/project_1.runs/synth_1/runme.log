@@ -1,0 +1,314 @@
+
+*** Running vivado
+    with args -log keyboard_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source keyboard_top.tcl
+
+
+
+****** Vivado v2024.1 (64-bit)
+  **** SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Thu Sep 18 20:38:40 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source keyboard_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 614.996 ; gain = 200.883
+Command: read_checkpoint -auto_incremental -incremental D:/EITF35/lab2/project_1/project_1.srcs/utils_1/imports/synth_1/testbench_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/EITF35/lab2/project_1/project_1.srcs/utils_1/imports/synth_1/testbench_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top keyboard_top -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Device 21-9227] Part: xc7a100tcsg324-1 does not have CEAM library.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 19996
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1489.961 ; gain = 455.629
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'keyboard_top' [D:/EITF35/lab2/keyboard_top.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'sync_keyboard' [D:/EITF35/lab2/sync_keyboard.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'sync_keyboard' (0#1) [D:/EITF35/lab2/sync_keyboard.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'edge_detector' [D:/EITF35/lab2/edge_detector.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'edge_detector' (0#1) [D:/EITF35/lab2/edge_detector.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'convert_scancode' [D:/EITF35/lab2/convert_scancode.sv:9]
+WARNING: [Synth 8-6090] variable 'valid_scan_code' is written by both blocking and non-blocking assignments, entire logic could be removed [D:/EITF35/lab2/convert_scancode.sv:48]
+WARNING: [Synth 8-6090] variable 'valid_scan_code' is written by both blocking and non-blocking assignments, entire logic could be removed [D:/EITF35/lab2/convert_scancode.sv:51]
+INFO: [Synth 8-6155] done synthesizing module 'convert_scancode' (0#1) [D:/EITF35/lab2/convert_scancode.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'keyboard_ctrl' [D:/EITF35/lab2/keyboard_ctrl.sv:83]
+INFO: [Synth 8-226] default block is never used [D:/EITF35/lab2/keyboard_ctrl.sv:169]
+INFO: [Synth 8-6155] done synthesizing module 'keyboard_ctrl' (0#1) [D:/EITF35/lab2/keyboard_ctrl.sv:83]
+INFO: [Synth 8-6157] synthesizing module 'convert_to_binary' [D:/EITF35/lab2/convert_to_binary.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'convert_to_binary' (0#1) [D:/EITF35/lab2/convert_to_binary.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'binary_to_sg' [D:/EITF35/lab2/binary_to_sg.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'binary_to_sg' (0#1) [D:/EITF35/lab2/binary_to_sg.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'keyboard_top' (0#1) [D:/EITF35/lab2/keyboard_top.sv:7]
+WARNING: [Synth 8-87] always_comb on 'shift_reg_reg' did not result in combinational logic [D:/EITF35/lab2/convert_scancode.sv:42]
+WARNING: [Synth 8-87] always_comb on 'bit_count_reg' did not result in combinational logic [D:/EITF35/lab2/convert_scancode.sv:43]
+WARNING: [Synth 8-87] always_comb on 'scan_code_reg' did not result in combinational logic [D:/EITF35/lab2/convert_scancode.sv:47]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1600.676 ; gain = 566.344
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1600.676 ; gain = 566.344
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1600.676 ; gain = 566.344
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1600.676 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [E:/papers/keyboard_top.xdc]
+Finished Parsing XDC File [E:/papers/keyboard_top.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [E:/papers/keyboard_top.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/keyboard_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/keyboard_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1692.062 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1692.062 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:18 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:18 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:18 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-327] inferring latch for variable 'scan_code_reg' [D:/EITF35/lab2/convert_scancode.sv:47]
+WARNING: [Synth 8-327] inferring latch for variable 'shift_reg_reg' [D:/EITF35/lab2/convert_scancode.sv:42]
+WARNING: [Synth 8-327] inferring latch for variable 'bit_count_reg' [D:/EITF35/lab2/convert_scancode.sv:43]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    4 Bit       Adders := 1     
++---Registers : 
+	                8 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input    8 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 2     
+	   4 Input    4 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/scan_code_reg[7]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/scan_code_reg[6]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/scan_code_reg[5]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/scan_code_reg[4]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/scan_code_reg[3]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/scan_code_reg[2]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/scan_code_reg[1]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/scan_code_reg[0]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/shift_reg_reg[10]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/shift_reg_reg[9]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/shift_reg_reg[8]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/shift_reg_reg[7]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/shift_reg_reg[6]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/shift_reg_reg[5]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/shift_reg_reg[4]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/shift_reg_reg[3]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/shift_reg_reg[2]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/shift_reg_reg[1]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/shift_reg_reg[0]) is unused and will be removed from module keyboard_top.
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/shift_reg_reg[10]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/shift_reg_reg[9]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/shift_reg_reg[8]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/shift_reg_reg[7]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/shift_reg_reg[6]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/shift_reg_reg[5]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/shift_reg_reg[4]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/shift_reg_reg[3]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/shift_reg_reg[2]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:29]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:29]
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/bit_count_reg[3]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/bit_count_reg[2]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/bit_count_reg[1]) is unused and will be removed from module keyboard_top.
+WARNING: [Synth 8-3332] Sequential element (convert_scancode_inst/bit_count_reg[0]) is unused and will be removed from module keyboard_top.
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/bit_count_reg[3]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:30]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:30]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:30]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/bit_count_reg[2]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:30]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:30]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:30]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/bit_count_reg[1]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:30]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:30]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:30]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'convert_scancode_inst/bit_count_reg[0]__0/Q' [D:/EITF35/lab2/convert_scancode.sv:30]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'GND' [D:/EITF35/lab2/convert_scancode.sv:30]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [D:/EITF35/lab2/convert_scancode.sv:30]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |     2|
+|3     |LUT1   |     1|
+|4     |LUT2   |     4|
+|5     |FDCE   |     9|
+|6     |IBUF   |     2|
+|7     |OBUF   |    20|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 1692.062 ; gain = 657.730
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 39 critical warnings and 27 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:18 ; elapsed = 00:00:29 . Memory (MB): peak = 1692.062 ; gain = 566.344
+Synthesis Optimization Complete : Time (s): cpu = 00:00:28 ; elapsed = 00:00:31 . Memory (MB): peak = 1692.062 ; gain = 657.730
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1692.062 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 2 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1692.062 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: daf819de
+INFO: [Common 17-83] Releasing license: Synthesis
+37 Infos, 32 Warnings, 39 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:34 ; elapsed = 00:00:44 . Memory (MB): peak = 1692.062 ; gain = 1074.145
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1692.062 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/EITF35/lab2/project_1/project_1.runs/synth_1/keyboard_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file keyboard_top_utilization_synth.rpt -pb keyboard_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Sep 18 20:39:46 2025...
